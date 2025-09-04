@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Movie Maker",
+  "description": "Generate realistic and interesting 3-5 minute movies from a text prompt and an optional image. Uses Gemini to power the video generation, with engaging movie quotes displayed during the creation process.",
+  "requestFramePermissions": []
+}
